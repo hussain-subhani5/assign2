@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Result Card</title>
+    <style>
+        body {
+            background-color: #ECF2FF;
+            font-family: sans-serif;
+            padding: 8% 25%;
+        }
+        main {
+            display: flex;
+            border-radius: 20px;
+            background-color: white;
+        }
+        .lsec {
+            padding: 10px 50px;
+            border-radius: 20px;
+            background: linear-gradient(#6A43FF, #302BE9);
+            color: white;
+            text-align: center;
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .cicle {
+            width: 70%;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(#4C23CD, #4734F0);
+            padding-bottom: 10px;
+        }
+        .cicle h1 {
+            font-size: 50px;
+        }
+        .rsec {
+            padding: 10px 50px;
+            width: 50%;
+        }
+        article img{
+            width: 15px;
+            height: 15px;
+        }
+        .rbox, .ybox, .gbox, .bbox {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 15px;
+            padding: 0 10px;
+            margin: 10px 0;
+        }
+        .rbox {
+            color: #db1a21;
+            background-color: #db1a2110;
+        }
+        .ybox {
+            color: #DBD000;
+            background-color: #DBD00010;
+        }
+        .gbox {
+            color: #1BA169;
+            background-color: #1BA16910;
+        }
+        .bbox {
+            color: #3F48CC;
+            background-color: #3F48CC10;
+        }
+        .rbox p, .ybox p, .gbox p, .bbox p {
+            color: #000;
+        }
+        button {
+            background-color: #2C3452;
+            color: #fff;
+            border-radius: 25px;
+            padding: 15px 10px;
+            margin: 10px 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="lsec">
+           <h4>Your Result</h4>
+            <div class="cicle">
+                <h1>76</h1>
+                <span>of 100</span>
+            </div>
+            <h2>Great</h2>
+            <span>You scored higher than 65% of the people who have taken these tests.</span>
+        </section>
+
+        <section class="rsec">
+            <h3>Summary</h3>
+            <article>
+                <section class="rbox">
+                    <!-- <img src="img/icon1.png" alt="R"> -->
+                    <span class="r">Reaction</span>
+                    <p><b>80</b> / 100</p>
+                </section>
+                <section class="ybox">
+                    <!-- <img src="img/icon3.png" alt="M"> -->
+                    <span class="y">Memory</span>
+                    <p><b>92</b> / 100</p>
+                </section>
+                <section class="gbox">
+                    <!-- <img src="img/icon2.png" alt="V"> -->
+                    <span class="g">Verbal</span>
+                    <p><b>61</b> / 100</p>
+                </section>
+                <section class="bbox">
+                    <!-- <img src="img/icon4.png" alt="V"> -->
+                    <span class="b">Visual</span>
+                    <p><b>73</b> / 100</p>
+                </section>
+                <button>Continue</button>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
